@@ -1,3 +1,4 @@
 Day 2 - Git practice
 Working on feature branch
 Fixed this typo
+Edited through github browser
